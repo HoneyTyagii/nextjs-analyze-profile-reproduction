@@ -1,0 +1,10 @@
+{
+  "nodes": [
+    {"id": 1, "hitCount": 2, "callFrame": {"functionName": "moduleA", "url": "file:///module-a.js", "lineNumber": 0, "columnNumber": 0}},
+    {"id": 2, "hitCount": 1, "callFrame": {"functionName": "moduleB", "url": "file:///module-b.js", "lineNumber": 0, "columnNumber": 0}}
+  ],
+  "startTime": 0,
+  "endTime": 1002,
+  "samples": [1, 1, 2],
+  "timeDeltas": [1, 1, 1000]
+}
